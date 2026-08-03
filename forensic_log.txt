@@ -1,0 +1,60 @@
+[2025-11-24 09:18:31] Starting recovery on: disk.img
+[2025-11-24 09:18:31] Loaded 683886 bytes from image
+[2025-11-24 09:18:31] 
+Scanning for JPG files...
+[2025-11-24 09:18:31] Found 13 headers and 6 footers
+[2025-11-24 09:18:31] Recovered recovered/jpg_0_102117.jpg (bytes 0 to 102117, size: 102117 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_120865_155821.jpg (bytes 120865 to 155821, size: 34956 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_138357_155821.jpg (bytes 138357 to 155821, size: 17464 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_247957_313454.jpg (bytes 247957 to 313454, size: 65497 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_290001_313454.jpg (bytes 290001 to 313454, size: 23453 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_319330_526908.jpg (bytes 319330 to 526908, size: 207578 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_324443_526908.jpg (bytes 324443 to 526908, size: 202465 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_374341_526908.jpg (bytes 374341 to 526908, size: 152567 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_484190_526908.jpg (bytes 484190 to 526908, size: 42718 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_506711_526908.jpg (bytes 506711 to 526908, size: 20197 bytes)
+[2025-11-24 09:18:31] Recovered recovered/jpg_564356_610175.jpg (bytes 564356 to 610175, size: 45819 bytes)
+[2025-11-24 09:18:31] Recovered 11 JPG file(s)
+[2025-11-24 09:18:31] 
+Scanning for PNG files...
+[2025-11-24 09:18:31] Found 1 headers and 1 footers
+[2025-11-24 09:18:31] Recovered recovered/png_102117_614713.png (bytes 102117 to 614713, size: 512596 bytes)
+[2025-11-24 09:18:31] Recovered 1 PNG file(s)
+[2025-11-24 09:18:31] 
+Scanning for PDF files...
+[2025-11-24 09:18:31] Found 1 headers and 1 footers
+[2025-11-24 09:18:31] Recovered recovered/pdf_614713_683885.pdf (bytes 614713 to 683885, size: 69172 bytes)
+[2025-11-24 09:18:31] Recovered 1 PDF file(s)
+[2025-11-24 09:18:31] 
+Recovery complete.
+
+[2025-11-24 15:08:52] Starting recovery on: disk.img
+[2025-11-24 15:08:52] Loaded 683886 bytes from image
+[2025-11-24 15:08:52] 
+Scanning for JPG files...
+[2025-11-24 15:08:52] Found 13 headers and 6 footers
+[2025-11-24 15:08:52] Recovered recovered/jpg_0_102117.jpg (bytes 0 to 102117, size: 102117 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_120865_155821.jpg (bytes 120865 to 155821, size: 34956 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_138357_155821.jpg (bytes 138357 to 155821, size: 17464 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_247957_313454.jpg (bytes 247957 to 313454, size: 65497 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_290001_313454.jpg (bytes 290001 to 313454, size: 23453 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_319330_526908.jpg (bytes 319330 to 526908, size: 207578 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_324443_526908.jpg (bytes 324443 to 526908, size: 202465 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_374341_526908.jpg (bytes 374341 to 526908, size: 152567 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_484190_526908.jpg (bytes 484190 to 526908, size: 42718 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_506711_526908.jpg (bytes 506711 to 526908, size: 20197 bytes)
+[2025-11-24 15:08:52] Recovered recovered/jpg_564356_610175.jpg (bytes 564356 to 610175, size: 45819 bytes)
+[2025-11-24 15:08:52] Recovered 11 JPG file(s)
+[2025-11-24 15:08:52] 
+Scanning for PNG files...
+[2025-11-24 15:08:52] Found 1 headers and 1 footers
+[2025-11-24 15:08:52] Recovered recovered/png_102117_614713.png (bytes 102117 to 614713, size: 512596 bytes)
+[2025-11-24 15:08:52] Recovered 1 PNG file(s)
+[2025-11-24 15:08:52] 
+Scanning for PDF files...
+[2025-11-24 15:08:52] Found 1 headers and 1 footers
+[2025-11-24 15:08:52] Recovered recovered/pdf_614713_683885.pdf (bytes 614713 to 683885, size: 69172 bytes)
+[2025-11-24 15:08:52] Recovered 1 PDF file(s)
+[2025-11-24 15:08:52] 
+Recovery complete.
+
